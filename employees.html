@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="bn">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Employees</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="container">
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="employees.html" class="active">Employee</a>
+                <a href="attendance.html">Attendance</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Employees</h2>
+
+        <div class="card">
+            <p class="small-muted">এই ভ্যারিয়েন্টে জাভাস্ক্রিপ্ট নেই — কর্মীদের CRUD এর জন্য একটি ব্যাকএন্ড দরকার।</p>
+            <form class="form-inline" method="post" action="/employees">
+                <input name="name" placeholder="Name" required />
+                <input name="role" placeholder="Role" />
+                <button class="btn" type="submit">Add</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h4>Employees (sample)</h4>
+            <table style="width:100%;border-collapse:collapse">
+                <thead>
+                    <tr><th style="text-align:left;padding:8px">Name</th><th style="text-align:left;padding:8px">Role</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td style="padding:8px">Example User</td><td style="padding:8px">Manager</td></tr>
+                </tbody>
+            </table>
+            <p class="small-muted">এখানে ডাইনামিক তালিকা দেখাতে সার্ভার-সাইড রেন্ডারিং বা API প্রয়োজন।</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container">© 2025</div>
+    </footer>
+
+</body>
+</html>

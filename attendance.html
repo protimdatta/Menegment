@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="bn">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Attendance</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+    <main class="container"</header>>
+        <h2>Attendance</h2>
+
+        <</nav>div class="card">
+            <p class="small-muted">এই পেজটি জাভাস্ক্রিপ্ট ছাড়া স্ট্যাটিক। উপস্থিতি রেকর্ড করার জন্য সার্ভার-সাইড ফর্ম বা API প্রয়োজন।</p>
+            <form method="post" action="/attendance">
+                <label for="attDate">Date</label>
+                <input type="date" id="attDate" name="date" />
+                <p class="small-muted">নামগুলি সার্ভার থেকে লোড করা উচিত; এখানে একটি নমুনা টেবিল দেখানো হলো:</p>
+                <table style="width:100%;border-collapse:collapse;margin-top:8px">
+                    <thead><tr><th style="text-align:left;padding:8px">Employee</th><th style="text-align:left;padding:8px">Present</th></tr></thead>
+                    <tbody>
+                        <tr><td style="padding:8px">Example User</td><td style="padding:8px"><input type="checkbox" name="present_exampleuser" /></td></tr>
+                    </tbody>
+                </table>
+                <div style="margin-top:10px">
+                    <button class="btn" type="submit">Save Attendance</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
